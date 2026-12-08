@@ -1,6 +1,13 @@
 [gd_scene format=3 uid="uid://bo4opnevbgyhh"]
 
 [ext_resource type="Script" uid="uid://cccrxbqea1wt2" path="res://player.gd" id="1_4flbx"]
+[ext_resource type="SpriteFrames" uid="uid://dakyqb73e7b45" path="res://c1/c1/c1.tres" id="2_onrkg"]
 
-[node name="Player" type="Node2D" unique_id=2033102626]
+[node name="Player" type="CharacterBody2D" unique_id=1317378407]
 script = ExtResource("1_4flbx")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1027078495]
+sprite_frames = ExtResource("2_onrkg")
+animation = &"Front Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1069474417]
