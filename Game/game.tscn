@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b3glrveb2bwgx"]
+
+[ext_resource type="PackedScene" uid="uid://bo4opnevbgyhh" path="res://player.tscn" id="1_80nbo"]
+[ext_resource type="Texture2D" uid="uid://iud4rulfvdq0" path="res://c1/c1/frontstand.png" id="2_7jktm"]
+[ext_resource type="Texture2D" uid="uid://mc6wk7pv27c3" path="res://c1/c1/leftstand.png" id="3_ryrav"]
+[ext_resource type="Texture2D" uid="uid://bu2v0s8wcirn0" path="res://c1/c1/rightstand.png" id="4_eow3j"]
+[ext_resource type="Texture2D" uid="uid://cvi0upof1sj3q" path="res://c1/c1/backstand.png" id="5_j5wjh"]
+
+[node name="Game" type="Node2D" unique_id=279770879]
+
+[node name="Player" parent="." unique_id=1317378407 instance=ExtResource("1_80nbo")]
+
+[node name="Frontstand" type="Sprite2D" parent="." unique_id=1561132164]
+position = Vector2(2, 112)
+texture = ExtResource("2_7jktm")
+
+[node name="Leftstand" type="Sprite2D" parent="." unique_id=1049160301]
+position = Vector2(-146, -3)
+texture = ExtResource("3_ryrav")
+
+[node name="Rightstand" type="Sprite2D" parent="." unique_id=695964550]
+position = Vector2(139, -1)
+texture = ExtResource("4_eow3j")
+
+[node name="Backstand" type="Sprite2D" parent="." unique_id=286536007]
+position = Vector2(1, -100)
+texture = ExtResource("5_j5wjh")
